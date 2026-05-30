@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KSO VIP</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Pyidaungsu',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    background:linear-gradient(
+        -45deg,
+        #00c6ff,
+        #0072ff,
+        #6a11cb,
+        #ff006e
+    );
+
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:100%;
+    max-width:550px;
+
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:30px;
+    padding:25px;
+
+    box-shadow:
+    0 0 20px rgba(255,255,255,.15),
+    0 0 40px rgba(0,255,255,.2);
+}
+
+.logo{
+    text-align:center;
+    font-size:70px;
+    color:#ffd700;
+
+    text-shadow:
+    0 0 10px #ffd700,
+    0 0 30px #ffd700;
+}
+
+.title{
+    text-align:center;
+    color:white;
+    font-size:38px;
+    font-weight:bold;
+    margin-top:10px;
+
+    text-shadow:
+    0 0 10px #00ffff;
+}
+
+.subtitle{
+    text-align:center;
+    color:white;
+    opacity:.8;
+    margin-top:8px;
+    margin-bottom:25px;
+}
+
+.download-btn{
+    display:block;
+    text-decoration:none;
+
+    background:linear-gradient(
+        45deg,
+        #ff006e,
+        #ff4d6d
+    );
+
+    color:white;
+    text-align:center;
+
+    padding:18px;
+    border-radius:20px;
+
+    font-size:18px;
+    font-weight:bold;
+
+    box-shadow:
+    0 0 20px rgba(255,0,110,.5);
+
+    transition:.3s;
+}
+
+.download-btn:hover{
+    transform:translateY(-5px);
+}
+
+.step-title{
+    text-align:center;
+    color:white;
+    font-size:28px;
+    margin-top:30px;
+    margin-bottom:20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.card{
+    overflow:hidden;
+    border-radius:20px;
+
+    border:2px solid rgba(255,255,255,.15);
+
+    background:rgba(255,255,255,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    display:block;
+}
+
+.info-box{
+    margin-top:25px;
+
+    background:rgba(0,0,0,.35);
+
+    border-radius:20px;
+    padding:20px;
+
+    color:white;
+    text-align:center;
+    line-height:1.8;
+}
+
+.vip{
+    color:#00ffff;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+    color:white;
+    opacity:.7;
+}
+
+@media(max-width:500px){
+
+.gallery{
+    grid-template-columns:1fr 1fr;
+}
+
+.card img{
+    height:220px;
+}
+
+.title{
+    font-size:30px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <i class="fas fa-crown"></i>
+    </div>
+
+    <div class="title">
+        KSO VIP
+    </div>
+
+    <div class="subtitle">
+        Premium VPN Service
+    </div>
+
+    <a class="download-btn"
+    href="https://github.com/Ksovip/KVPN/releases/download/v1.0.12/KVPN.apk">
+        <i class="fas fa-download"></i>
+        APP ဒေါင်းလုတ်လုပ်ပါ
+    </a>
+
+    <div class="step-title">
+        ID ပို့နည်း
+    </div>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="https://raw.githubusercontent.com/KYAWSOEOO8/Box2/refs/heads/main/vip1.jpg" alt="VIP 1">
+        </div>
+
+        <div class="card">
+            <img src="https://raw.githubusercontent.com/KYAWSOEOO8/Box2/refs/heads/main/vip2.jpg" alt="VIP 2">
+        </div>
+
+    </div>
+
+    <div class="info-box">
+
+        <div class="vip">
+            👑 VIP စာရင်းကို နှိပ်ပါ
+        </div>
+
+        📋 Copy TOKEN ကို နှိပ်ပြီး<br>
+        TOKEN နံပါတ်ကို Admin ထံ ပို့ပေးပါ
+
+    </div>
+
+    <div class="footer">
+        © 2026 KSO VIP
+    </div>
+
+</div>
+
+</body>
+</html>
